@@ -595,9 +595,9 @@ GEM
     terrapin (0.6.0)
       climate_control (>= 0.0.3, < 1.0)
     thor (1.5.0)
-    thruster (0.1.18)
-    thruster (0.1.18-aarch64-linux)
-    thruster (0.1.18-x86_64-linux)
+    thruster (0.1.19)
+    thruster (0.1.19-aarch64-linux)
+    thruster (0.1.19-x86_64-linux)
     tilt (2.7.0)
     timeout (0.6.0)
     tsort (0.2.0)
@@ -651,8 +651,10 @@ DEPENDENCIES
   factory_bot (>= 4.8)
   factory_bot_rails
   ffaker (~> 2.13)
+  image_processing (~> 1.2)
   jbuilder
   kamal
+  mini_magick
   pg (~> 1.1)
   propshaft
   puma (>= 5.0)
